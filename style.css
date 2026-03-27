@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    text-align: center;
+}
+
+/* MENU */
+
+nav {
+    background-color: #ffc0cb; /* rosa bebê */
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Efeito quando passa o mouse */
+
+nav a:hover {
+    color: #ff69b4; /* rosa mais forte */
+}
+
+/* Títulos */
+
+h1, h2 {
+    color: #ff69b4;
+}
+
+/* Imagens */
+
+img {
+    margin-top: 15px;
+    border-radius: 15px;
+    max-width: 300px;
+}
+
+/* Botão do formulário */
+
+button {
+    background-color: #ffc0cb;
+    border: none;
+    padding: 10px 18px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Botão mais escuro ao passar o mouse */
+
+button:hover {
+    background-color: #ff69b4;
+}
